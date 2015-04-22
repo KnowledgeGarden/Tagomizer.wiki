@@ -36,4 +36,4 @@ Given some tree root node, a Tag Proposal in this case, there are these acts whi
 * Strike a conclusion (one conclusion per conversation)
 
 **Implementation**
-Structured conversations exist as the conversation app. They are tree structured, and supports of [Issue-based Information Systems](http://en.wikipedia.org/wiki/Issue-Based_Information_System).
+Structured conversations exist as the conversation app. They are tree structured, and support [Issue-based Information Systems](http://en.wikipedia.org/wiki/Issue-Based_Information_System).
